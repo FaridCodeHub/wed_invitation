@@ -1,0 +1,163 @@
+/* Reset some default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+    background-color: #e5d9d9; /*#f4f4f4;*/
+    font-family: monospace, Arial, sans-serif;
+    font-size: x-large;
+}
+
+
+/* Container with border */
+.studentInfo {
+    display: flex;
+    align-items: center;
+    border: 2px solid #333;
+    border-radius: 10px;
+    background-color: #fff;
+    padding: 20px;
+    width: 750px;
+    margin: auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Profile image styling */
+.studentProfile img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    /*filter: grayscale(100%);*/
+    border: 3px solid #0077cc;
+    margin-right: 80px;
+    margin-left: 30px;
+}
+
+/* Student data */
+.studentData {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 10px;
+}
+
+/* Styling labels and headings */
+.studentData span {
+    font-weight: bold;
+    color: #333;
+    margin-right: 5px;
+}
+
+.studentData h1,
+.studentData h2,
+.studentData h3 {
+    display: block;
+    font-weight: normal;
+    color: #444;
+}
+
+/* Button-style anchor */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #0077cc;
+    color: #fff;
+    text-decoration: none;
+    border: 2px solid #0077cc;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    margin-top: 15px;
+    width: fit-content;
+}
+
+.btn:hover {
+    background-color: #fff;
+    color: #0077cc;
+}
+
+/*Styling invite.html*/
+/* Wedding Invitation Styles */
+.inviteCard {
+    background: #fffdfb;
+    border: 2px solid #e1b894;
+    border-radius: 12px;
+    padding: 40px;
+    min-width: 700px;
+    max-width: 800px;
+    text-align: center;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    color: #4b2e1e;
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+/*Intro*/
+.intro h2{
+    color: #6b4240;
+}
+.intro h3{
+    color: #b0896a;
+    line-height: 1.6;
+}
+/* Location Info */
+.wedLocation {
+    font-size: 0.8rem;
+    margin: 10px 0px 10px 0px;
+}
+/*Event Style*/
+.event h3{
+    color: #b0896a;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+/* Schedule List */
+.event ol {
+    text-align: left;
+    margin: 0 auto 20px;
+    padding-left: 20px;
+    font-size: 0.8rem;
+    line-height: 1.3;
+    max-width: 400px;
+}
+
+/* Menu List (use bullets instead of dashes) */
+.event dl {
+    font-size: 0.95rem;
+    text-align: left;
+    margin: 0 auto;
+    max-width: 400px;
+}
+
+.event dt {
+    font-weight: bold;
+    color: #5b3520;
+    font-size: large;
+}
+
+.event dd {
+    margin-left: 20px;
+    list-style-type: disc;
+    color: black;
+    font-size: medium;
+}
+
+.inviteCard > span:last-of-type{
+    font-weight: bold;
+    color: black;
+    text-align: center;
+    margin-top: 10px;
+    font-size: large;
+}
