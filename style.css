@@ -146,12 +146,18 @@ html, body {
     color: #5b3520;
     font-size: large;
 }
-
+.event dd::before {
+    content: "• ";      /* bullet character */
+    color: #5b3520;     /* bullet color */
+    position: absolute;
+    left: -15px;
+}
 .event dd {
-    margin-left: 20px;
+    margin-left: 45px;
     list-style-type: disc;
     color: black;
     font-size: medium;
+    position: relative;
 }
 
 .inviteCard > span:last-of-type{
